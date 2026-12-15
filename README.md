@@ -26,6 +26,7 @@ My LeetCode solutions in C++ — covering DSA, algorithms, and problem-solving.
 | [0976-largest-perimeter-triangle](https://github.com/Harshit-mehra21/Leetcode/tree/main/0976-largest-perimeter-triangle/) | Easy |
 | [1002-find-common-characters](https://github.com/Harshit-mehra21/Leetcode/tree/main/1002-find-common-characters/) | Easy |
 | [2091-removing-minimum-and-maximum-from-array](https://github.com/Harshit-mehra21/Leetcode/tree/main/2091-removing-minimum-and-maximum-from-array/) | Medium |
+| [2824-count-pairs-whose-sum-is-less-than-target](https://github.com/Harshit-mehra21/Leetcode/tree/main/2824-count-pairs-whose-sum-is-less-than-target/) | Easy |
 | [3069-distribute-elements-into-two-arrays-i](https://github.com/Harshit-mehra21/Leetcode/tree/main/3069-distribute-elements-into-two-arrays-i/) | Easy |
 | [3903-smallest-stable-index-i](https://github.com/Harshit-mehra21/Leetcode/tree/main/3903-smallest-stable-index-i/) | Easy |
 ## Hash Table
@@ -70,6 +71,7 @@ My LeetCode solutions in C++ — covering DSA, algorithms, and problem-solving.
 | [0217-contains-duplicate](https://github.com/Harshit-mehra21/Leetcode/tree/main/0217-contains-duplicate/) | Easy |
 | [0347-top-k-frequent-elements](https://github.com/Harshit-mehra21/Leetcode/tree/main/0347-top-k-frequent-elements/) | Medium |
 | [0976-largest-perimeter-triangle](https://github.com/Harshit-mehra21/Leetcode/tree/main/0976-largest-perimeter-triangle/) | Easy |
+| [2824-count-pairs-whose-sum-is-less-than-target](https://github.com/Harshit-mehra21/Leetcode/tree/main/2824-count-pairs-whose-sum-is-less-than-target/) | Easy |
 ## Divide and Conquer
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -116,6 +118,7 @@ My LeetCode solutions in C++ — covering DSA, algorithms, and problem-solving.
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/Harshit-mehra21/Leetcode/tree/main/0153-find-minimum-in-rotated-sorted-array/) | Medium |
 | [0154-find-minimum-in-rotated-sorted-array-ii](https://github.com/Harshit-mehra21/Leetcode/tree/main/0154-find-minimum-in-rotated-sorted-array-ii/) | Hard |
 | [0209-minimum-size-subarray-sum](https://github.com/Harshit-mehra21/Leetcode/tree/main/0209-minimum-size-subarray-sum/) | Medium |
+| [2824-count-pairs-whose-sum-is-less-than-target](https://github.com/Harshit-mehra21/Leetcode/tree/main/2824-count-pairs-whose-sum-is-less-than-target/) | Easy |
 ## Two Pointers
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -126,6 +129,7 @@ My LeetCode solutions in C++ — covering DSA, algorithms, and problem-solving.
 | [0321-create-maximum-number](https://github.com/Harshit-mehra21/Leetcode/tree/main/0321-create-maximum-number/) | Hard |
 | [0567-permutation-in-string](https://github.com/Harshit-mehra21/Leetcode/tree/main/0567-permutation-in-string/) | Medium |
 | [0876-middle-of-the-linked-list](https://github.com/Harshit-mehra21/Leetcode/tree/main/0876-middle-of-the-linked-list/) | Easy |
+| [2824-count-pairs-whose-sum-is-less-than-target](https://github.com/Harshit-mehra21/Leetcode/tree/main/2824-count-pairs-whose-sum-is-less-than-target/) | Easy |
 ## Math
 | Problem Name | Difficulty |
 | ------- | ------- |
