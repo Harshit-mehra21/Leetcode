@@ -10,6 +10,7 @@ My LeetCode solutions in C++ — covering DSA, algorithms, and problem-solving.
 | [0033-search-in-rotated-sorted-array](https://github.com/Harshit-mehra21/Leetcode/tree/main/0033-search-in-rotated-sorted-array/) | Medium |
 | [0036-valid-sudoku](https://github.com/Harshit-mehra21/Leetcode/tree/main/0036-valid-sudoku/) | Medium |
 | [0041-first-missing-positive](https://github.com/Harshit-mehra21/Leetcode/tree/main/0041-first-missing-positive/) | Hard |
+| [0053-maximum-subarray](https://github.com/Harshit-mehra21/Leetcode/tree/main/0053-maximum-subarray/) | Medium |
 | [0075-sort-colors](https://github.com/Harshit-mehra21/Leetcode/tree/main/0075-sort-colors/) | Medium |
 | [0081-search-in-rotated-sorted-array-ii](https://github.com/Harshit-mehra21/Leetcode/tree/main/0081-search-in-rotated-sorted-array-ii/) | Medium |
 | [0084-largest-rectangle-in-histogram](https://github.com/Harshit-mehra21/Leetcode/tree/main/0084-largest-rectangle-in-histogram/) | Hard |
@@ -93,6 +94,7 @@ My LeetCode solutions in C++ — covering DSA, algorithms, and problem-solving.
 ## Divide and Conquer
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0053-maximum-subarray](https://github.com/Harshit-mehra21/Leetcode/tree/main/0053-maximum-subarray/) | Medium |
 | [0169-majority-element](https://github.com/Harshit-mehra21/Leetcode/tree/main/0169-majority-element/) | Easy |
 | [0347-top-k-frequent-elements](https://github.com/Harshit-mehra21/Leetcode/tree/main/0347-top-k-frequent-elements/) | Medium |
 ## Heap (Priority Queue)
@@ -199,6 +201,7 @@ My LeetCode solutions in C++ — covering DSA, algorithms, and problem-solving.
 ## Dynamic Programming
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0053-maximum-subarray](https://github.com/Harshit-mehra21/Leetcode/tree/main/0053-maximum-subarray/) | Medium |
 | [0070-climbing-stairs](https://github.com/Harshit-mehra21/Leetcode/tree/main/0070-climbing-stairs/) | Easy |
 | [0907-sum-of-subarray-minimums](https://github.com/Harshit-mehra21/Leetcode/tree/main/0907-sum-of-subarray-minimums/) | Medium |
 ## Design
