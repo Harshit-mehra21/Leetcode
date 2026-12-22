@@ -9,6 +9,7 @@ My LeetCode solutions in C++ — covering DSA, algorithms, and problem-solving.
 | [0001-two-sum](https://github.com/Harshit-mehra21/Leetcode/tree/main/0001-two-sum/) | Easy |
 | [0011-container-with-most-water](https://github.com/Harshit-mehra21/Leetcode/tree/main/0011-container-with-most-water/) | Medium |
 | [0018-4sum](https://github.com/Harshit-mehra21/Leetcode/tree/main/0018-4sum/) | Medium |
+| [0026-remove-duplicates-from-sorted-array](https://github.com/Harshit-mehra21/Leetcode/tree/main/0026-remove-duplicates-from-sorted-array/) | Easy |
 | [0033-search-in-rotated-sorted-array](https://github.com/Harshit-mehra21/Leetcode/tree/main/0033-search-in-rotated-sorted-array/) | Medium |
 | [0036-valid-sudoku](https://github.com/Harshit-mehra21/Leetcode/tree/main/0036-valid-sudoku/) | Medium |
 | [0041-first-missing-positive](https://github.com/Harshit-mehra21/Leetcode/tree/main/0041-first-missing-positive/) | Hard |
@@ -163,6 +164,7 @@ My LeetCode solutions in C++ — covering DSA, algorithms, and problem-solving.
 | [0011-container-with-most-water](https://github.com/Harshit-mehra21/Leetcode/tree/main/0011-container-with-most-water/) | Medium |
 | [0018-4sum](https://github.com/Harshit-mehra21/Leetcode/tree/main/0018-4sum/) | Medium |
 | [0019-remove-nth-node-from-end-of-list](https://github.com/Harshit-mehra21/Leetcode/tree/main/0019-remove-nth-node-from-end-of-list/) | Medium |
+| [0026-remove-duplicates-from-sorted-array](https://github.com/Harshit-mehra21/Leetcode/tree/main/0026-remove-duplicates-from-sorted-array/) | Easy |
 | [0075-sort-colors](https://github.com/Harshit-mehra21/Leetcode/tree/main/0075-sort-colors/) | Medium |
 | [0088-merge-sorted-array](https://github.com/Harshit-mehra21/Leetcode/tree/main/0088-merge-sorted-array/) | Easy |
 | [0125-valid-palindrome](https://github.com/Harshit-mehra21/Leetcode/tree/main/0125-valid-palindrome/) | Easy |
