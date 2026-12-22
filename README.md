@@ -74,6 +74,7 @@ My LeetCode solutions in C++ — covering DSA, algorithms, and problem-solving.
 ## Simulation
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0844-backspace-string-compare](https://github.com/Harshit-mehra21/Leetcode/tree/main/0844-backspace-string-compare/) | Easy |
 | [3069-distribute-elements-into-two-arrays-i](https://github.com/Harshit-mehra21/Leetcode/tree/main/3069-distribute-elements-into-two-arrays-i/) | Easy |
 ## Greedy
 | Problem Name | Difficulty |
@@ -92,6 +93,7 @@ My LeetCode solutions in C++ — covering DSA, algorithms, and problem-solving.
 | [0402-remove-k-digits](https://github.com/Harshit-mehra21/Leetcode/tree/main/0402-remove-k-digits/) | Medium |
 | [0438-find-all-anagrams-in-a-string](https://github.com/Harshit-mehra21/Leetcode/tree/main/0438-find-all-anagrams-in-a-string/) | Medium |
 | [0567-permutation-in-string](https://github.com/Harshit-mehra21/Leetcode/tree/main/0567-permutation-in-string/) | Medium |
+| [0844-backspace-string-compare](https://github.com/Harshit-mehra21/Leetcode/tree/main/0844-backspace-string-compare/) | Easy |
 | [1002-find-common-characters](https://github.com/Harshit-mehra21/Leetcode/tree/main/1002-find-common-characters/) | Easy |
 ## Sorting
 | Problem Name | Difficulty |
@@ -178,6 +180,7 @@ My LeetCode solutions in C++ — covering DSA, algorithms, and problem-solving.
 | [0283-move-zeroes](https://github.com/Harshit-mehra21/Leetcode/tree/main/0283-move-zeroes/) | Easy |
 | [0321-create-maximum-number](https://github.com/Harshit-mehra21/Leetcode/tree/main/0321-create-maximum-number/) | Hard |
 | [0567-permutation-in-string](https://github.com/Harshit-mehra21/Leetcode/tree/main/0567-permutation-in-string/) | Medium |
+| [0844-backspace-string-compare](https://github.com/Harshit-mehra21/Leetcode/tree/main/0844-backspace-string-compare/) | Easy |
 | [0876-middle-of-the-linked-list](https://github.com/Harshit-mehra21/Leetcode/tree/main/0876-middle-of-the-linked-list/) | Easy |
 | [0977-squares-of-a-sorted-array](https://github.com/Harshit-mehra21/Leetcode/tree/main/0977-squares-of-a-sorted-array/) | Easy |
 | [2824-count-pairs-whose-sum-is-less-than-target](https://github.com/Harshit-mehra21/Leetcode/tree/main/2824-count-pairs-whose-sum-is-less-than-target/) | Easy |
@@ -211,6 +214,7 @@ My LeetCode solutions in C++ — covering DSA, algorithms, and problem-solving.
 | [0402-remove-k-digits](https://github.com/Harshit-mehra21/Leetcode/tree/main/0402-remove-k-digits/) | Medium |
 | [0496-next-greater-element-i](https://github.com/Harshit-mehra21/Leetcode/tree/main/0496-next-greater-element-i/) | Easy |
 | [0739-daily-temperatures](https://github.com/Harshit-mehra21/Leetcode/tree/main/0739-daily-temperatures/) | Medium |
+| [0844-backspace-string-compare](https://github.com/Harshit-mehra21/Leetcode/tree/main/0844-backspace-string-compare/) | Easy |
 | [0901-online-stock-span](https://github.com/Harshit-mehra21/Leetcode/tree/main/0901-online-stock-span/) | Medium |
 | [0907-sum-of-subarray-minimums](https://github.com/Harshit-mehra21/Leetcode/tree/main/0907-sum-of-subarray-minimums/) | Medium |
 ## Monotonic Stack
