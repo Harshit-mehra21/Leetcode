@@ -7,6 +7,7 @@ My LeetCode solutions in C++ — covering DSA, algorithms, and problem-solving.
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0001-two-sum](https://github.com/Harshit-mehra21/Leetcode/tree/main/0001-two-sum/) | Easy |
+| [0018-4sum](https://github.com/Harshit-mehra21/Leetcode/tree/main/0018-4sum/) | Medium |
 | [0033-search-in-rotated-sorted-array](https://github.com/Harshit-mehra21/Leetcode/tree/main/0033-search-in-rotated-sorted-array/) | Medium |
 | [0036-valid-sudoku](https://github.com/Harshit-mehra21/Leetcode/tree/main/0036-valid-sudoku/) | Medium |
 | [0041-first-missing-positive](https://github.com/Harshit-mehra21/Leetcode/tree/main/0041-first-missing-positive/) | Hard |
@@ -91,6 +92,7 @@ My LeetCode solutions in C++ — covering DSA, algorithms, and problem-solving.
 ## Sorting
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0018-4sum](https://github.com/Harshit-mehra21/Leetcode/tree/main/0018-4sum/) | Medium |
 | [0056-merge-intervals](https://github.com/Harshit-mehra21/Leetcode/tree/main/0056-merge-intervals/) | Medium |
 | [0075-sort-colors](https://github.com/Harshit-mehra21/Leetcode/tree/main/0075-sort-colors/) | Medium |
 | [0088-merge-sorted-array](https://github.com/Harshit-mehra21/Leetcode/tree/main/0088-merge-sorted-array/) | Easy |
@@ -156,6 +158,7 @@ My LeetCode solutions in C++ — covering DSA, algorithms, and problem-solving.
 ## Two Pointers
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0018-4sum](https://github.com/Harshit-mehra21/Leetcode/tree/main/0018-4sum/) | Medium |
 | [0019-remove-nth-node-from-end-of-list](https://github.com/Harshit-mehra21/Leetcode/tree/main/0019-remove-nth-node-from-end-of-list/) | Medium |
 | [0075-sort-colors](https://github.com/Harshit-mehra21/Leetcode/tree/main/0075-sort-colors/) | Medium |
 | [0088-merge-sorted-array](https://github.com/Harshit-mehra21/Leetcode/tree/main/0088-merge-sorted-array/) | Easy |
