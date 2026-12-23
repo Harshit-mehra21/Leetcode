@@ -42,6 +42,7 @@ My LeetCode solutions in C++ — covering DSA, algorithms, and problem-solving.
 | [0739-daily-temperatures](https://github.com/Harshit-mehra21/Leetcode/tree/main/0739-daily-temperatures/) | Medium |
 | [0881-boats-to-save-people](https://github.com/Harshit-mehra21/Leetcode/tree/main/0881-boats-to-save-people/) | Medium |
 | [0907-sum-of-subarray-minimums](https://github.com/Harshit-mehra21/Leetcode/tree/main/0907-sum-of-subarray-minimums/) | Medium |
+| [0948-bag-of-tokens](https://github.com/Harshit-mehra21/Leetcode/tree/main/0948-bag-of-tokens/) | Medium |
 | [0976-largest-perimeter-triangle](https://github.com/Harshit-mehra21/Leetcode/tree/main/0976-largest-perimeter-triangle/) | Easy |
 | [0977-squares-of-a-sorted-array](https://github.com/Harshit-mehra21/Leetcode/tree/main/0977-squares-of-a-sorted-array/) | Easy |
 | [1002-find-common-characters](https://github.com/Harshit-mehra21/Leetcode/tree/main/1002-find-common-characters/) | Easy |
@@ -87,6 +88,7 @@ My LeetCode solutions in C++ — covering DSA, algorithms, and problem-solving.
 | [0402-remove-k-digits](https://github.com/Harshit-mehra21/Leetcode/tree/main/0402-remove-k-digits/) | Medium |
 | [0611-valid-triangle-number](https://github.com/Harshit-mehra21/Leetcode/tree/main/0611-valid-triangle-number/) | Medium |
 | [0881-boats-to-save-people](https://github.com/Harshit-mehra21/Leetcode/tree/main/0881-boats-to-save-people/) | Medium |
+| [0948-bag-of-tokens](https://github.com/Harshit-mehra21/Leetcode/tree/main/0948-bag-of-tokens/) | Medium |
 | [0976-largest-perimeter-triangle](https://github.com/Harshit-mehra21/Leetcode/tree/main/0976-largest-perimeter-triangle/) | Easy |
 | [2091-removing-minimum-and-maximum-from-array](https://github.com/Harshit-mehra21/Leetcode/tree/main/2091-removing-minimum-and-maximum-from-array/) | Medium |
 ## String
@@ -112,6 +114,7 @@ My LeetCode solutions in C++ — covering DSA, algorithms, and problem-solving.
 | [0347-top-k-frequent-elements](https://github.com/Harshit-mehra21/Leetcode/tree/main/0347-top-k-frequent-elements/) | Medium |
 | [0611-valid-triangle-number](https://github.com/Harshit-mehra21/Leetcode/tree/main/0611-valid-triangle-number/) | Medium |
 | [0881-boats-to-save-people](https://github.com/Harshit-mehra21/Leetcode/tree/main/0881-boats-to-save-people/) | Medium |
+| [0948-bag-of-tokens](https://github.com/Harshit-mehra21/Leetcode/tree/main/0948-bag-of-tokens/) | Medium |
 | [0976-largest-perimeter-triangle](https://github.com/Harshit-mehra21/Leetcode/tree/main/0976-largest-perimeter-triangle/) | Easy |
 | [0977-squares-of-a-sorted-array](https://github.com/Harshit-mehra21/Leetcode/tree/main/0977-squares-of-a-sorted-array/) | Easy |
 | [2824-count-pairs-whose-sum-is-less-than-target](https://github.com/Harshit-mehra21/Leetcode/tree/main/2824-count-pairs-whose-sum-is-less-than-target/) | Easy |
@@ -191,6 +194,7 @@ My LeetCode solutions in C++ — covering DSA, algorithms, and problem-solving.
 | [0844-backspace-string-compare](https://github.com/Harshit-mehra21/Leetcode/tree/main/0844-backspace-string-compare/) | Easy |
 | [0876-middle-of-the-linked-list](https://github.com/Harshit-mehra21/Leetcode/tree/main/0876-middle-of-the-linked-list/) | Easy |
 | [0881-boats-to-save-people](https://github.com/Harshit-mehra21/Leetcode/tree/main/0881-boats-to-save-people/) | Medium |
+| [0948-bag-of-tokens](https://github.com/Harshit-mehra21/Leetcode/tree/main/0948-bag-of-tokens/) | Medium |
 | [0977-squares-of-a-sorted-array](https://github.com/Harshit-mehra21/Leetcode/tree/main/0977-squares-of-a-sorted-array/) | Easy |
 | [2824-count-pairs-whose-sum-is-less-than-target](https://github.com/Harshit-mehra21/Leetcode/tree/main/2824-count-pairs-whose-sum-is-less-than-target/) | Easy |
 ## Math
